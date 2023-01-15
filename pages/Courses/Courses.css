@@ -1,0 +1,89 @@
+.courseSubjects {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.scrollable {
+  width: 70% !important;
+}
+.courseHedear{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+#desktop{
+    display: none;
+}
+#mobile{
+    display: block;
+}
+.searchBox {
+  width: 40%;
+  text-align: left;
+  height: auto;
+}
+.searchInput {
+  width: 95%;
+  background-image: url(../../img/Search.svg);
+  background-repeat: no-repeat;
+  background-position-y: center;
+  background-position-x: 10px;
+  text-indent: 20px;
+  height: 42px;
+  border: 1px solid #aeb2c6;
+  border-radius: 8px;
+}
+.coursePagination {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+}
+.coursePagination a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  color: #121212;
+  text-decoration: none;
+  transition: background-color 0.3s;
+  border-radius: 5px;
+}
+.coursePagination :first-child,
+.coursePagination :last-child {
+  padding: 0px;
+}
+.coursePagination a img {
+  width: 32px;
+  height: 32px;
+}
+
+.coursePagination a.active {
+  background-color: #fbca0c;
+  color: #121212;
+}
+
+.coursePagination a:hover:not(.active) {
+  background-color: #ddd;
+}
+
+@media only screen and (min-width: 1250px) {
+    .courseHedear{
+        width: 100%;
+    }
+    #mobile{
+        display: none;
+    }
+    #desktop{
+        display: block;
+    }
+    .searchInput{
+        width: 65%;
+    }
+}
