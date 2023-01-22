@@ -1,0 +1,127 @@
+.ehrazMainContainer {
+  display: flex;
+  flex-direction: column;
+  padding: 42px 16px;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+}
+.ehrazMainContainer h1 {
+  font-family: iranSansBold;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  color: #121212;
+  margin: 0px;
+}
+.borderContainer {
+  width: 100%;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+/*----------------------------------------------<Progress bar>-------------------------------------------------*/
+.progress-container::before {
+  content: "";
+  background: #d3d7e4;
+  position: absolute;
+  top: 20%;
+  transform: translateY(-50%);
+  height: 4px;
+  width: 70%;
+  z-index: -1;
+}
+
+.progress-container {
+  direction: rtl;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  position: relative;
+  margin-bottom: 30px;
+  max-width: 100%;
+  width: 80%;
+  margin: auto;
+}
+
+.circle {
+  background: #fff;
+  color: #d3d7e4;
+  border-radius: 50%;
+  height: 37px;
+  width: 37px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #d3d7e4;
+  transition: 0.4s ease;
+}
+.progress-circle-container {
+  color: #aeb2c6;
+  width: 33.33%;
+}
+
+.progress-circle-container p {
+  font-family: iranSansX;
+  color: #aeb2c6;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.progress-circle-container.active div {
+  border-color: #fbca0c;
+  color: #121212;
+}
+.progress-circle-container.active p {
+  font-family: iranSansDemiBold;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  color: #121212;
+}
+
+.progress-circle-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+/*----------------------------------------------</Progress bar>-------------------------------------------------*/
+
+.ehrazSubmitBtnContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.ehrazSubmitBtnContainer button {
+  width: 130px;
+  height: 51px;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+}
+.submitBtn {
+  background-color: #a31c20;
+}
+.previousBtn {
+  background-color: #aeb2c6;
+}
+
+@media only screen and (min-width: 1250px) {
+  .ehrazMainContainer {
+    width: 45%;
+    margin: auto;
+  }
+  .borderContainer {
+    border: 1px solid #d3d7e4;
+    border-radius: 8px;
+    padding: 16px 24px;
+  }
+  .ehrazSubmitBtnContainer button {
+    width: 40%;
+    height: 55px;
+  }
+}

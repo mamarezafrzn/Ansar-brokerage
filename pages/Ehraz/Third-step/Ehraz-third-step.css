@@ -1,0 +1,65 @@
+.ehrazFileInputContainer {
+}
+.ehrazFileInputForm {
+  display: flex;
+  flex-direction: column;
+  padding: 0px;
+  gap: 16px;
+}
+.inputBtn {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  text-align: right;
+  align-items: center;
+  justify-items: start;
+  padding: 16px 8px;
+  gap: 8px;
+  border: 1px dashed #aeb2c6;
+  border-radius: 6px;
+}
+.inputBtn p {
+  margin: 0px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #26272a;
+}
+.inputBtn input[type="file"] {
+  position: absolute;
+  top: 0;
+  right: 0;
+  min-width: 100%;
+  min-height: 100%;
+  font-size: 100px;
+  text-align: right;
+  filter: alpha(opacity=0);
+  opacity: 0;
+  outline: none;
+  background: white;
+  cursor: inherit;
+  display: block;
+}
+.inputInfo {
+  display: flex;
+  flex-direction: column;
+  padding: 0px;
+  gap: 3px;
+}
+.inputInfo p {
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 21px;
+  color: #787b86;
+  margin: 0px;
+}
+.ehrazSubmitBtnContainer{
+    margin-top: 16px;
+}
+/* @media only screen and (min-width: 1250px) {
+    .ehrazSubmitBtnContainer{
+        margin-top: 0px;
+    } 
+} */
