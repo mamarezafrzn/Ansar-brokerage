@@ -1,0 +1,129 @@
+.branchesMain {
+  min-height: 500px;
+  background-image: url(../../img/branches.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  padding: 20px 16px 150px 16px;
+}
+.branchesItems{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.branchesContent {
+  display: flex;
+  flex-direction: column;
+  padding: 0px;
+  gap: 32px;
+}
+.branchesContent h1 {
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 48px;
+  color: #fff;
+}
+.branchesContent h1::before {
+  content: "";
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  background: #a31c20;
+  border-radius: 8px;
+  margin-left: 8px;
+}
+.accordionItem {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #d3d7e4;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  color: white;
+}
+.branchAccordionBtn {
+  background-color: transparent;
+  height: 94px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 32px;
+  gap: 10px;
+  border-radius: 8px;
+  border: none;
+  color: white;
+}
+
+.branchItemArrow {
+  background-image: url(../../img/branches-arrow-down.svg);
+  width: 24px;
+  height: 24px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.accordionActive .branchItemArrow {
+  background-image: url(../../img/branches-arrow-up.svg) !important;
+}
+
+.branchAccordionBtn :last-child {
+  margin-right: auto;
+}
+.branchName {
+  font-family: iranSansBlack;
+  font-weight: 900;
+  font-size: 20px;
+  line-height: 30px;
+}
+.branchCount {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+}
+.accordionContent {
+  display: none;
+  flex-direction: column;
+  padding: 20px;
+}
+.branchInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.branchInfo:not(:last-child) {
+  border-bottom: 1px solid #fff;
+  padding-bottom: 40px;
+  margin-bottom: 50px;
+}
+.branchAddress h3 {
+  margin-top: 0px;
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 24px;
+}
+.branchAddress div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+.branchMap img {
+  width: 95%;
+  height: 95%;
+}
+.branchMap{
+    text-align: center;
+}
+@media only screen and (min-width: 1250px) {
+    .branchesMain{
+        padding: 20px 100px 50px 100px;
+    }
+    .branchInfo{
+        flex-direction: row;
+    }
+    .accordionItem{
+        width: 70%;
+    }
+}
