@@ -1,0 +1,120 @@
+.mainContainer {
+  width: 100%;
+  height: auto;
+  padding: 60px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: right;
+  gap: 16px;
+  background-color: #ffffff;
+}
+.mainContainer h3 {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 36px;
+  text-align: right;
+  color: #121212;
+}
+.mainSectionHedear {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.mainSectionHedear h3::before {
+  content: "";
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  background: #a31c20;
+  border-radius: 8px;
+  margin-left: 8px;
+}
+.scrollable {
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap;
+  gap: 28px !important;
+  overflow-x: scroll;
+  cursor: grab;
+  overflow: auto;
+  white-space: nowrap;
+}
+.scrollable::-webkit-scrollbar {
+  display: none;
+}
+.sectionSubjects {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* .scrollable::-webkit-scrollbar {
+      width: 100px !important;
+      height: 3px !important;
+    }
+    
+    .scrollable::-webkit-scrollbar-thumb {
+      background-color: #A31C20;
+    } */
+.scrollable h5 {
+  font-family: iranSansX;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #787b86;
+  padding: 10px;
+}
+.scrollable .active {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  color: #000000;
+  border-bottom: 3px solid #a31c20;
+}
+.searchBox {
+  width: 40%;
+  text-align: left;
+  height: auto;
+}
+.searchInput {
+  width: 95%;
+  background-image: url(../img/Search.svg);
+  background-repeat: no-repeat;
+  background-position-y: center;
+  background-position-x: 10px;
+  text-indent: 20px;
+  height: 42px;
+  border: 1px solid #aeb2c6;
+  border-radius: 8px;
+}
+#mobile {
+  display: block;
+}
+#desktop {
+  display: none;
+}
+
+@media only screen and (min-width: 1250px) {
+  .mainSectionHedear {
+    width: 100%;
+  }
+  #mobile {
+    display: none;
+  }
+  #desktop {
+    display: block;
+  }
+  .searchInput {
+    width: 65%;
+  }
+
+  .mainContainer {
+    padding: 60px 100px;
+    gap: 32px;
+  }
+}

@@ -1,0 +1,121 @@
+.mainContainer {
+  background-image: url(../../img/contact-us-backGround.svg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.mainSectionHedear h3 {
+  color: #fff;
+}
+.contactUsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.contactUsForm {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #fff;
+}
+.contactUsForm h5 {
+  font-family: iranSansDemiBold;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  margin: 0px;
+}
+.contactUsForm input,
+textarea {
+  padding: 10px;
+  background-color: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  border-radius: 5px;
+  box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.5);
+}
+.contactUsForm input::placeholder,
+textarea::placeholder {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 24px;
+  color: #d3d7e4;
+}
+.contactUsForm input {
+  height: 60px;
+}
+.contactUsCaptcha {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 19px;
+}
+.contactUsCaptcha input {
+  width: 50%;
+}
+.contactUsCaptcha img {
+  height: 60px;
+}
+.contactUsForm button {
+  padding: 10px;
+  background-color: #a31c20;
+  border-radius: 8px;
+  color: #fff;
+  font-family: iranSansDemiBold;
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 39px;
+  border: none;
+}
+.contactUsInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: #fff;
+}
+.contactUsLocation h5 {
+  font-family: iranSansDemiBold;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  padding: 10px;
+  border-bottom: 2px solid #a31c20;
+  margin: 0px 0px 12px 0px;
+}
+.contactUsLocation img {
+  width: 100%;
+}
+.contactUsCommunicationWays h5 {
+  font-family: iranSansDemiBold;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  padding: 10px;
+  border-bottom: 2px solid #a31c20;
+  margin: 0px 0px 12px 0px;
+}
+.contactUsCommunicationWays div {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.contactUsCommunicationWays div p {
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  margin: 0px;
+}
+
+@media only screen and (min-width: 1250px) {
+    .contactUsContainer{
+        flex-direction: row;
+        gap: 167px;
+    }   
+    .contactUsForm{
+        width: 50%;
+    }
+    .contactUsInfo{
+        width: 50%;
+    }
+}

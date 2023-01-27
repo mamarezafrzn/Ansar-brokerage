@@ -1,0 +1,59 @@
+.newsCardsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.newsCardItem {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  gap: 16px;
+  border: 1px solid #d3d7e4;
+  border-radius: 8px;
+  width: 100%;
+}
+.newsCardItem img {
+  width: 100%;
+  height: 100%;
+}
+.newsInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.cardDescription {
+  font-family: iranSansBold;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 32px;
+  color: #121212;
+  margin: 0px;
+}
+.cardDate {
+  font-family: iranSansLight;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 24px;
+  margin: 0px;
+}
+
+@media only screen and (min-width: 1200px) {
+    .newsCardsContainer{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .newsCardItem{
+        width: 48.5%;
+        flex-direction: row;
+        justify-content: center;
+    }
+    .newsCardItem img{
+        width: 25%;
+    }
+}
+@media only screen and (min-width: 1800px){
+  .newsCardItem{
+    width: 49%;
+    justify-content: flex-start;
+  }
+}

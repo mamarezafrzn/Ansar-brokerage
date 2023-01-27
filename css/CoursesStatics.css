@@ -1,38 +1,39 @@
 /*------------------------------------------------ <COURSES> -------------------------------------------------------*/
 
 .coursesContainer {
-    width: 100%;
-    height: auto;
-    padding: 60px 16px;
-    display: flex;
-    flex-direction: column;
-    justify-content: right;
-    gap: 16px;
-    background-color: #ffffff;
-    scrollbar-color: red yellow !important;
-  }
-  .coursesContainer h3 {
-    font-style: normal;
-    font-weight: 700;
-    font-size: 24px;
-    line-height: 36px;
-    text-align: right;
-    color: #121212;
-  }
-  .scrollable {
-    display: flex !important;
-    flex-direction: row !important;
-    flex-wrap: nowrap;
-    gap: 28px !important;
-    overflow-x: scroll;
-    cursor: grab;
-    overflow: auto;
-    white-space: nowrap;
-  }
-  .scrollable::-webkit-scrollbar {
-    display: none;
-  }
-  /* .scrollable::-webkit-scrollbar {
+  width: 100%;
+  height: auto;
+  padding: 60px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: right;
+  gap: 16px;
+  background-color: #ffffff;
+  scrollbar-color: red yellow !important;
+}
+.coursesContainer h3 {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 36px;
+  text-align: right;
+  color: #121212;
+}
+
+.scrollable {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap;
+  gap: 28px !important;
+  overflow-x: scroll;
+  cursor: grab;
+  overflow: auto;
+  white-space: nowrap;
+}
+.scrollable::-webkit-scrollbar {
+  display: none;
+}
+/* .scrollable::-webkit-scrollbar {
       width: 100px !important;
       height: 3px !important;
     }
@@ -40,47 +41,92 @@
     .scrollable::-webkit-scrollbar-thumb {
       background-color: #A31C20;
     } */
-  .scrollable h5 {
-    font-family: iranSansX;
-    font-style: normal;
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 24px;
-    color: #787b86;
-    padding: 10px;
+.scrollable h5 {
+  font-family: iranSansX;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #787b86;
+  padding: 10px;
+}
+.scrollable .active {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  color: #000000;
+  border-bottom: 3px solid #a31c20;
+}
+.courseCardsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+.courseCard {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #e8ebf4;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.05),
+    -2px -4px 20px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+.courseCard img {
+  width: 100%;
+}
+.courseCard h6 {
+  font-family: iranSansBold;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 32px;
+  margin: 8px 0px;
+}
+.courseDetailes {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 0px;
+}
+.courseDetailes p {
+  font-family: iranSansLight;
+  margin: 0px;
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 28px;
+  color: #787b86;
+}
+.courseCard a {
+  font-family: iranSansBold;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  text-decoration: underline;
+  color: #787b86;
+  float: left;
+}
+
+/*------------------------------------------------ </COURSES> -------------------------------------------------------*/
+
+@media only screen and (min-width: 1250px) {
+  /*------------------------------------------------ <COURSES> -------------------------------------------------------*/
+
+  .coursesContainer {
+    padding: 60px 100px;
+    gap: 32px;
   }
-  .scrollable .active {
-    font-style: normal;
-    font-weight: 700;
-    font-size: 16px;
-    line-height: 24px;
-    color: #000000;
-    border-bottom: 3px solid #a31c20;
-  }
+  /* .logosContainer {
+      cursor: pointer;
+      justify-content: center;
+    } */
   .courseCardsContainer {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-    width: 100%;
+    flex-direction: row !important;
+    flex-basis: 33.333333%;
+    flex-wrap: wrap;
   }
   .courseCard {
-    width: 100%;
-    padding: 16px;
-    border: 1px solid #e8ebf4;
-    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.05),
-      -2px -4px 20px rgba(0, 0, 0, 0.05);
-    border-radius: 8px;
-    background-color: #ffffff;
-  }
-  .courseCard img {
-    width: 100%;
-  }
-  .courseCard h6 {
-    font-family: iranSansBold;
-    font-weight: 700;
-    font-size: 16px;
-    line-height: 32px;
-    margin: 8px 0px;
+    flex: 0 0 32%;
   }
   .courseDetailes {
     width: 100%;
@@ -88,53 +134,6 @@
     flex-direction: column;
     padding: 0px;
   }
-  .courseDetailes p {
-    font-family: iranSansLight;
-    margin: 0px;
-    font-weight: 300;
-    font-size: 16px;
-    line-height: 28px;
-    color: #787b86;
-  }
-  .courseCard a {
-    font-family: iranSansBold;
-    font-weight: 700;
-    font-size: 16px;
-    line-height: 24px;
-    text-decoration: underline;
-    color: #787b86;
-    float: left;
-  }
-  
+
   /*------------------------------------------------ </COURSES> -------------------------------------------------------*/
-  
-  @media only screen and (min-width: 1250px) {
-    /*------------------------------------------------ <COURSES> -------------------------------------------------------*/
-  
-    .coursesContainer {
-      padding: 60px 100px;
-      gap: 32px;
-    }
-    /* .logosContainer {
-      cursor: pointer;
-      justify-content: center;
-    } */
-    .courseCardsContainer {
-      flex-direction: row !important;
-      flex-basis: 33.333333%;
-      flex-wrap: wrap;
-  
-    }
-    .courseCard{
-      flex: 0 0 32%;
-    }
-    .courseDetailes {
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      padding: 0px;
-    }
-  
-    /*------------------------------------------------ </COURSES> -------------------------------------------------------*/
-  }
-  
+}
