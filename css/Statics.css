@@ -374,6 +374,9 @@ a {
   .mobileMenuBtns {
     display: none;
   }
+  .dropdown-btn::after{
+    display: none;
+  }
   /*------------------------------------------------ <HEADER> -------------------------------------------------------*/
   .mainHeader {
     height: 72px;
