@@ -1,72 +1,86 @@
+.mainContainer {
+  background-image: url(../../img/about-us-back.svg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding-left: 0px;
+  padding-right: 0px;
+}
+.mainSectionHedear h3 {
+  padding: 0px 16px;
+}
+.mainSectionHedear h3 {
+  color: #fff;
+}
 .aboutUsContainer h5 {
-  margin: 0px 0px 12px 0px;
-  font-family: iranSansDemiBold;
-  font-weight: 600;
+  padding: 0px 16px;
+  font-weight: 400;
   font-size: 20px;
   line-height: 30px;
+  margin-top: 0px;
+  color: #fff;
 }
-.aboutUsCardContainer {
+.firtParaAboutUs {
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 27px;
+  color: #fff;
+  padding: 0px 16px;
 }
-.aboutUsCard {
+.statistics {
+  background-color: rgba(18, 18, 18, 0.5);
   display: flex;
   flex-direction: column;
-  padding: 24px 23px;
-  gap: 23px;
-  border: 1px solid #d3d7e4;
-  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.1);
-  border-radius: 8px;
+  padding: 0px 24px;
+  gap: 16px;
+  color: #fff;
 }
-.aboutUsCard img {
-  border-radius: 8px;
-}
-.aboutUsCardDesctiption {
-  display: flex;
-  flex-direction: column;
-  gap: 7px;
-}
-.aboutUsCardDesctiptionBefore::before {
-  content: "";
-  display: inline-block;
-  float: right;
-  margin-left: 5px;
-  width: 5px;
-  height: 86px;
-  background: #fbca0c;
-  border-radius: 8px;
-}
-.aboutUsPersonName {
+.statistics p {
   font-family: iranSansDemiBold;
-  font-weight: 600;
-  font-size: 20px;
-  line-height: 30px;
   margin: 0px;
-  padding: 5px;
-}
-.aboutUsPersonPosition {
-  font-family: iranSansDemiBold;
   font-weight: 600;
-  font-size: 20px;
-  line-height: 30px;
-  color: #787b86;
-  margin: 0px;
-  padding: 5px;
+  font-size: 24px;
+  line-height: 36px;
+  color: #fff;
+}
+.statistics p span {
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 72px;
+
+  color: #fbca0c;
+}
+.secondParaAboutUs {
+  color: #fff;
+  padding: 0px 16px;
 }
 
 @media only screen and (min-width: 1250px) {
-    .aboutUsCardContainer{
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap:42px 20px;
-    }
-    .aboutUsCard{
-        width: 23.5%;
-    }
-}
-@media only screen and (min-width: 1700px){
-    .aboutUsCard{
-        width: 24%;
-    }
+  .mainSectionHedear h3 {
+    padding: 0px 100px;
+  }
+  .aboutUsContainer h5 {
+    margin-right: 36px;
+    padding: 0px 100px;
+  }
+  /* .aboutUsContainer div{
+    padding-right: 36px;
+    padding-left: 36px;
+  } */
+  .statistics {
+    padding: 40px 100px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 46px;
+  }
+  .firtParaAboutUs {
+    padding: 0px 100px;
+    margin-right: 36px;
+  }
+  .secondParaAboutUs {
+    margin-right: 36px;
+    padding: 0px 100px;
+  }
 }

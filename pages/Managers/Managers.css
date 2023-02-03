@@ -1,0 +1,72 @@
+.aboutUsContainer h5 {
+  margin: 0px 0px 12px 0px;
+  font-family: iranSansDemiBold;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+}
+.aboutUsCardContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.aboutUsCard {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 23px;
+  gap: 23px;
+  border: 1px solid #d3d7e4;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+.aboutUsCard img {
+  border-radius: 8px;
+}
+.aboutUsCardDesctiption {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.aboutUsCardDesctiptionBefore::before {
+  content: "";
+  display: inline-block;
+  float: right;
+  margin-left: 5px;
+  width: 5px;
+  height: 86px;
+  background: #fbca0c;
+  border-radius: 8px;
+}
+.aboutUsPersonName {
+  font-family: iranSansDemiBold;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  margin: 0px;
+  padding: 5px;
+}
+.aboutUsPersonPosition {
+  font-family: iranSansDemiBold;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  color: #787b86;
+  margin: 0px;
+  padding: 5px;
+}
+
+@media only screen and (min-width: 1250px) {
+    .aboutUsCardContainer{
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap:42px 20px;
+    }
+    .aboutUsCard{
+        width: 23.5%;
+    }
+}
+@media only screen and (min-width: 1700px){
+    .aboutUsCard{
+        width: 24%;
+    }
+}

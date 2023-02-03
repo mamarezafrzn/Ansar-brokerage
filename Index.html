@@ -5,27 +5,63 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="./css/Index.css" />
-    <link rel="stylesheet" href="./css/Statics.css">
-    <link rel="stylesheet" href="./css/CoursesStatics.css">
+    <link rel="stylesheet" href="./css/Statics.css" />
+    <link rel="stylesheet" href="./css/CoursesStatics.css" />
+    <script src="./js/jquery-3.6.3.min.js"></script>
+
     <title>کارگزاری انصار</title>
   </head>
   <body>
     <header class="mainHeader">
       <nav class="mainNav">
         <img class="desktopLogo" src="./img/Logo.svg" alt="desktop logo" />
-        <a href="" class="logo"
-          ><img class="mobileLogo" src="./img/mobileLogo.svg" alt="mobile logo"
-        /></a>
+        <a href="" class="logo">
+          <img
+            class="mobileLogo"
+            src="./img/mobileLogo.svg"
+            alt="mobile logo"
+          />
+        </a>
         <input class="menu-btn" type="checkbox" id="menu-btn" />
         <label class="menu-icon" for="menu-btn"
-          ><span class="navicon"></span
-        ></label>
+          ><span class="navicon"></span>
+        </label>
 
         <ul class="navLinks">
+          <li class="mobileMenuBtns">
+            <button class="mobileMenuLoginBtn">
+              ورود به سامانه معاملات برخط
+            </button>
+            <button class="mobileMenuRegisterBtn">ثبت نام</button>
+          </li>
           <li><a href="">خانه</a></li>
-          <li><a href="">درباره ما</a></li>
+          <li class="dropdown-btn"><a href="">درباره ما</a></li>
+          <div class="aboutUs-dropdown-container">
+            <li><a href="">تماس با ما</a></li>
+            <li><a href="">کارگزاری انصار در یک نگاه</a></li>
+            <li><a href="">مجوزها</a></li>
+            <li><a href="">هیئت مدیره</a></li>
+          </div>
           <li><a href="">اخبار</a></li>
-          <li><a href="">خدمات</a></li>
+          <li class="dropdown-btn"><a href="">خدمات</a></li>
+          <div class="aboutUs-dropdown-container">
+            <li class="dropdown-btn"><a href="">معاملات بر خط</a></li>
+
+            <div class="moamelat-dropdown-container">
+              <li><a href="">درباره معاملات بر خط</a></li>
+              <li><a href="">قوانین و مقررات - دستور العمل</a></li>
+              <li><a href="">همراه پلاس</a></li>
+              <li><a href="">سامانه معاملات بر خط</a></li>
+              <li><a href="">سامانه ثبت نام غیر حضوری</a></li>
+            </div>
+
+            <li class="dropdown-btn"><a href="">بورس کالا، انرژی و آتی</a></li>
+            <div></div>
+            <li class="dropdown-btn"><a href="">صندوق‌های سرمایه‌گذاری</a></li>
+            <div></div>
+            <li><a href="">فرم‌های مورد نیاز</a></li>
+            <li><a href="">سامانه معاملات الکترونیک (آفلاین) </a></li>
+          </div>
           <li><a href="">شماره حساب</a></li>
           <li><a href="">شعب</a></li>
           <li><a href="">آموزش و رویداد</a></li>
@@ -37,6 +73,31 @@
       </div>
     </header>
     <section class="sliderSectionContainer">
+      <div class="autoSlider">
+        <section class="img-slider">
+          <div class="slider-container">
+            <div class="slide">
+              <p>نمایشگاه بین المللی</p>
+              <a href="">برای مشاهده بیشتر کلیک کنید</a>
+            </div>
+
+            <div class="slide">
+              <p>نمایشگاه بین المللی</p>
+              <a href="">برای مشاهده بیشتر کلیک کنید</a>
+            </div>
+
+            <div class="slide">
+              <p>نمایشگاه بین المللی</p>
+              <a href="">برای مشاهده بیشتر کلیک کنید</a>
+            </div>
+
+            <div class="slide">
+              <p>نمایشگاه بین المللی</p>
+              <a href="">برای مشاهده بیشتر کلیک کنید</a>
+            </div>
+          </div>
+        </section>
+      </div>
       <div class="sliderSectionContent">
         <div class="topSlider">
           <div class="titleContainer">
@@ -54,15 +115,18 @@
         <div class="bottomSlider">
           <h4>خدمات غیر حضوری</h4>
           <div class="sliderServices">
-            <a href=""
-              ><img src="./img/fingerprint.svg" alt="fingerprint" />
-              <p>ثبت‌ نام غیرحضوری</p></a
-            >
+          
+              <a href=""
+                ><img src="./img/fingerprint.svg" alt="fingerprint" />
+                <p>ثبت‌ نام غیرحضوری</p></a
+              >
+            
 
             <a href=""
               ><img src="./img/trending-up.svg" alt="trending" />
               <p>سامانه معاملات برخط</p></a
-            ><a href=""
+            >
+            <a href=""
               ><img src="./img/wifi.svg" alt="wifi" />
               <p>سامانه معاملات اینترنتی</p></a
             ><a href=""
@@ -340,5 +404,6 @@
   </body>
 
   <script src="./js/scrollable.js"></script>
-
+  <script src="./js/AutimaticSlider.js"></script>
+  <script src="./js/navDropDown.js"></script>
 </html>

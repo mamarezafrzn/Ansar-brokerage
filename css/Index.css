@@ -1,8 +1,7 @@
-
 /*------------------------------------------------ <SLIDER> -------------------------------------------------------*/
 
 .sliderSectionContainer {
-  padding: 56px 16px;
+  padding: 150px 16px;
   width: 100%;
   min-height: 1000px;
   background-image: url(../img/back_2\ 1.svg);
@@ -23,6 +22,105 @@
   background: transparent;
   color: #ffffff;
 }
+
+/*------------------------------------------------<SLIDER><AUTOMATIC></SLIDER>--------------------------------------*/
+.autoSlider {
+  background-color: rgba(30, 31, 33, 0.6);
+  box-shadow: 0px 3px 3px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  height: 100px;
+  position: absolute;
+  top: 64px;
+  left: 0px;
+}
+.img-slider {
+  position: relative;
+  width: 100%;
+  height: 100px;
+  overflow: hidden;
+}
+.img-slider .slider-container {
+  position: absolute;
+  /* width: 300%; */
+  width: 400%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  animation: slider 30s infinite;
+}
+.img-slider .slider-container .slide {
+  color: #ffffff;
+  position: relative;
+  /* width: 33.33333333%; */
+  width: 25%;
+  height: 100%;
+  float: left;
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  padding: 12px 100px;
+  gap: 12px;
+}
+.img-slider .slider-container .slide p {
+  font-family: iranSansDemiBold;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0px;
+}
+.img-slider .slider-container .slide a {
+  text-decoration: underline;
+  text-underline-offset: 8px;
+  color: #ffffff;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+/* @keyframes slider {
+  0%,
+  25%,
+  100% {
+    left: 0;
+  }
+
+  30%,
+  55% {
+    left: -100%;
+  }
+
+  60%,
+  85% {
+    left: -200%;
+  }
+} */
+@keyframes slider {
+  0%,
+  25%,
+  100% {
+    left: 0;
+  }
+
+  30%,
+  50% {
+    left: -100%;
+  }
+
+  55%,
+  75% {
+    left: -200%;
+  }
+  80%,
+  95% {
+    left: -300%;
+  }
+}
+
+/*------------------------------------------------<SLIDER></AUTOMATIC></SLIDER>--------------------------------------*/
 .topSlider {
   width: 100%;
   height: auto;
@@ -112,16 +210,70 @@
   padding: 8px 16px;
   gap: 8px;
   min-height: 93px;
-  background: #52555c;
-  mix-blend-mode: hard-light;
-  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.03);
-  border-radius: 16px;
-  border: 1px solid white;
+  border-radius: 16px !important;
+  -webkit-border-radius: 16px !important;
+  /* border: 1px solid #fff; */
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  background: #52555c;
+  mix-blend-mode: hard-light;
+  position: relative;
+  /* border-image: linear-gradient(
+      45deg,
+      white,
+      white,
+      white,
+      #6c6c6c,
+      #6c6c6c,
+      #6c6c6c,
+      white,
+      white,
+      white
+    )
+    1;
+  border-width: 1px;
+  border-style: solid; */
 }
+.sliderServices a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  padding: 1px; /* control the border thickness */
+  background: linear-gradient(
+    25deg,
+    rgba(255, 255, 255, 0.838),
+    rgba(255, 255, 255, 0.664),
+    rgba(255, 255, 255, 0.664),
+    #6c6c6c,
+    #6c6c6c,
+    #6c6c6c,
+    rgba(255, 255, 255, 0.57),
+    rgba(255, 255, 255, 0.664),
+    rgba(255, 255, 255, 0.838)
+  );
+  /* border-image: linear-gradient(
+      200deg,
+      rgba(255, 255, 255, 0.626),
+      rgba(255, 255, 255, 0.626),
+      rgba(255, 255, 255, 0.626),
+      #6c6c6c,
+      #6c6c6c,
+      #6c6c6c,
+      rgba(255, 255, 255, 0.626),
+      rgba(255, 255, 255, 0.626),
+      rgba(255, 255, 255, 0.626)
+    )
+    1; */
+  border-width: 0px;
+  border-style: solid;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
 
+  pointer-events: none;
+}
 .sliderServices p {
   margin: 0px;
   padding: 0px;
@@ -372,9 +524,6 @@
 /*------------------------------------------------ </FEATURES> -------------------------------------------------------*/
 
 @media only screen and (min-width: 1250px) {
-
-  
-
   /*------------------------------------------------ <SLIDER> -------------------------------------------------------*/
   .sliderSectionContent {
     width: 100%;
@@ -383,7 +532,7 @@
     gap: 140px;
   }
   .sliderSectionContainer {
-    padding: 140px 100px;
+    padding: 200px 100px;
   }
 
   .titleContainer h2 {
@@ -410,6 +559,38 @@
     font-size: 14px;
     min-height: 131px;
   }
+  .sliderServices a::before{
+    background: linear-gradient(
+      233deg,
+      rgba(255, 255, 255, 0.838),
+      rgba(255, 255, 255, 0.664),
+      rgba(255, 255, 255, 0.664),
+      #6c6c6c,
+      #6c6c6c,
+      #6c6c6c,
+      rgba(255, 255, 255, 0.57),
+      rgba(255, 255, 255, 0.664),
+      rgba(255, 255, 255, 0.838)
+    );
+    /* border-image: linear-gradient(
+        45deg,
+        rgba(255, 255, 255, 0.664),
+        rgba(255, 255, 255, 0.664),
+        rgba(255, 255, 255, 0.664),
+        #6c6c6c,
+        #6c6c6c,
+        #6c6c6c,
+        rgba(255, 255, 255, 0.664),
+        rgba(255, 255, 255, 0.664),
+        rgba(255, 255, 255, 0.664)
+      )
+      1; */
+  }
+  /*------------------------------------------------<SLIDER><AUTOMATIC></SLIDER>--------------------------------------*/
+  .autoSlider {
+    top: 72px;
+  }
+  /*------------------------------------------------<SLIDER></AUTOMATIC></SLIDER>--------------------------------------*/
   /*------------------------------------------------ </SLIDER> -------------------------------------------------------*/
 
   /*------------------------------------------------ <NEWS> -------------------------------------------------------*/
@@ -527,8 +708,6 @@
     flex: none;
   } */
   /*------------------------------------------------ </FEATURES> -------------------------------------------------------*/
-
-  
 }
 
 @media only screen and (min-width: 1460px) {

@@ -1,355 +1,457 @@
 @font-face {
-    font-family: iranSansX;
-    src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-Regular.ttf");
-  }
-  @font-face {
-    font-family: iranSansBlack;
-    src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-Black.ttf");
-  }
-  @font-face {
-    font-family: iranSansBold;
-    src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-Bold.ttf");
-  }
-  @font-face {
-    font-family: iranSansExtraBold;
-    src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-ExtraBold.ttf");
-  }
-  @font-face {
-    font-family: iranSansDemiBold;
-    src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-DemiBold.ttf");
-  }
-  @font-face {
-    font-family: iranSansLight;
-    src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-Light.ttf");
-  }
-  * {
-    box-sizing: border-box !important;
-    text-decoration: none;
-    list-style-type: none;
-    font-family: iranSansX;
-  }
-  
-  body {
-    box-sizing: border-box;
-    margin: 0px;
-    padding: 0px;
-    background-color: #ffffff;
-    direction: rtl;
-  }
-  h1 {
-    font-family: iranSansBlack;
-  }
-  h2,h3{
-    font-family: iranSansBold;
-  }
-  a {
-    color: #121212;
-  }
-  /*------------------------------------------------ <HEADER> -------------------------------------------------------*/
-  .mainHeader {
-    width: 100%;
-    min-height: 56px;
-    background-color: #ffffff;
-    /* position: fixed; */
-    z-index: 3;
-    position: sticky;
-    top: 0;
-  }
-  
-  .mainNav {
-    overflow: hidden;
-    height: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 16px;
-    line-height: 24px;
-    width: 100%;
-  }
-  
-  .desktopLogo {
-    display: none;
-  }
-  .menuRegister {
-    display: none;
-  }
-  .mobileLogo {
-  }
-  .mainNav ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    overflow: hidden;
-  }
-  .mainHeader li a {
-    display: block;
-    padding: 20px 20px;
-    text-decoration: none;
-  }
-  .mainHeader li a:hover,
-  .mainHeader .menu-btn:hover {
-    background-color: #f4f4f4;
-  }
-  .mainHeader .logo {
-    display: block;
-    float: left;
-    font-size: 2em;
-    padding: 10px 20px;
-    text-decoration: none;
-  }
-  .mainHeader .navLinks {
-    clear: both;
-    max-height: 0;
-    transition: max-height 0.2s ease-out;
-  }
-  .mainHeader .menu-icon {
-    cursor: pointer;
-    display: inline-block;
-    float: right;
-    padding: 28px 20px;
-    position: relative;
-    user-select: none;
-  }
-  .mainHeader .menu-icon .navicon {
-    background: #333;
-    display: block;
-    height: 2px;
-    position: relative;
-    transition: background 0.2s ease-out;
-    width: 18px;
-  }
-  .mainHeader .menu-icon .navicon:before,
-  .mainHeader .menu-icon .navicon:after {
-    background: #333;
-    content: "";
-    display: block;
-    height: 100%;
-    position: absolute;
-    transition: all 0.2s ease-out;
-    width: 100%;
-  }
-  .mainHeader .menu-icon .navicon:before {
-    top: 5px;
-  }
-  
-  .mainHeader .menu-icon .navicon:after {
-    top: -5px;
-  }
-  
-  /* menu btn */
-  
-  .mainHeader .menu-btn {
-    display: none;
-  }
-  
-  .mainHeader .menu-btn:checked ~ .navLinks {
-    max-height: 470px;
-  }
-  
-  .mainHeader .menu-btn:checked ~ .menu-icon .navicon {
-    background: transparent;
-  }
-  
-  .mainHeader .menu-btn:checked ~ .menu-icon .navicon:before {
-    transform: rotate(-45deg);
-  }
-  
-  .mainHeader .menu-btn:checked ~ .menu-icon .navicon:after {
-    transform: rotate(45deg);
-    top: -5px !important;
-  }
-  
-  .mainHeader .menu-btn:checked ~ .menu-icon:not(.steps) .navicon:before,
-  .headmainHeaderer .menu-btn:checked ~ .menu-icon:not(.steps) .navicon:after {
-    top: -5px !important;
-  }
-  .menuRegister {
-    display: none;
-  }
-  .loginBtn {
-    display: none;
-    padding: 8px 15px;
-    gap: 10px;
-    width: 224px;
-    height: 40px;
-    background: #ffffff;
-    border: 1px solid #a31c20;
-    border-radius: 4px;
-    color: #a31c20;
-    font-family: iranSansBold;
-    font-weight: 700;
-    font-size: 16px;
-    line-height: 24px;
-    font-style: normal;
-  }
-  .registerBtn {
-    display: none;
-    background-color: #a31c20;
-    padding: 8px 16px;
-    border-radius: 4px;
-    color: #ffffff;
-    border: none;
-    font-style: normal;
-    font-family: iranSansBold;
-    font-weight: 700;
-    font-size: 16px;
-    line-height: 24px;
-  }
-  /*------------------------------------------------ </HEADER> -------------------------------------------------------*/
-  
+  font-family: iranSansX;
+  src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-Regular.ttf");
+}
+@font-face {
+  font-family: iranSansBlack;
+  src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-Black.ttf");
+}
+@font-face {
+  font-family: iranSansBold;
+  src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-Bold.ttf");
+}
+@font-face {
+  font-family: iranSansExtraBold;
+  src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-ExtraBold.ttf");
+}
+@font-face {
+  font-family: iranSansDemiBold;
+  src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-DemiBold.ttf");
+}
+@font-face {
+  font-family: iranSansLight;
+  src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-Light.ttf");
+}
+@font-face {
+  font-family: iranSansMedium;
+  src: url("../fonts/IranSansX\(Pro\)/iransansX-family/IRANSansX-Medium.ttf");
+}
+* {
+  box-sizing: border-box !important;
+  text-decoration: none;
+  list-style-type: none;
+  font-family: iranSansX;
+}
+
+body {
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+  background-color: #ffffff;
+  direction: rtl;
+}
+h1 {
+  font-family: iranSansBlack;
+}
+h2,
+h3 {
+  font-family: iranSansBold;
+}
+a {
+  color: #121212;
+}
+/*------------------------------------------------ <HEADER> -------------------------------------------------------*/
+.mainHeader {
+  width: 100%;
+  min-height: 56px;
+  background-color: #ffffff;
+  /* position: fixed; */
+  z-index: 3;
+  position: sticky;
+  top: 0;
+}
+
+.mainNav {
+  overflow: hidden;
+  height: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 24px;
+  width: 100%;
+}
+
+.desktopLogo {
+  display: none;
+}
+.menuRegister {
+  display: none;
+}
+.mobileLogo {
+}
+.mainNav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow: scroll;
+}
+.mainHeader li a {
+  display: block;
+  padding: 20px 20px;
+  text-decoration: none;
+  color: #ffffff;
+}
+/* .mainHeader li a:hover,
+.mainHeader .menu-btn:hover {
+  background-color: #f4f4f4;
+} */
+.mainHeader .logo {
+  display: block;
+  float: left;
+  font-size: 2em;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+.mainHeader .navLinks {
+  clear: both;
+  max-height: 0;
+  /* height: auto; */
+  overflow-y: scroll;
+  transition: max-height 0.2s ease-out;
+}
+
+.navLinks li:not(:last-child) {
+  border-bottom: 1px solid #a31c20;
+}
+.navLinks li{
+  background-color: #26272a;
+}
+.mainHeader .menu-icon {
+  cursor: pointer;
+  display: inline-block;
+  float: right;
+  padding: 28px 20px;
+  position: relative;
+  user-select: none;
+}
+.mainHeader .menu-icon .navicon {
+  background: #333;
+  display: block;
+  height: 2px;
+  position: relative;
+  transition: background 0.2s ease-out;
+  width: 18px;
+}
+.mainHeader .menu-icon .navicon:before,
+.mainHeader .menu-icon .navicon:after {
+  background: #333;
+  content: "";
+  display: block;
+  height: 100%;
+  position: absolute;
+  transition: all 0.2s ease-out;
+  width: 100%;
+}
+.mainHeader .menu-icon .navicon:before {
+  top: 5px;
+}
+
+.mainHeader .menu-icon .navicon:after {
+  top: -5px;
+}
+
+/* menu btn */
+
+.mainHeader .menu-btn {
+  display: none;
+}
+
+.mainHeader .menu-btn:checked ~ .navLinks {
+  min-height: 470px;
+}
+
+.mainHeader .menu-btn:checked ~ .menu-icon .navicon {
+  background: transparent;
+}
+
+.mainHeader .menu-btn:checked ~ .menu-icon .navicon:before {
+  transform: rotate(-45deg);
+}
+
+.mainHeader .menu-btn:checked ~ .menu-icon .navicon:after {
+  transform: rotate(45deg);
+  top: -5px !important;
+}
+
+.mainHeader .menu-btn:checked ~ .menu-icon:not(.steps) .navicon:before,
+.headmainHeaderer .menu-btn:checked ~ .menu-icon:not(.steps) .navicon:after {
+  top: -5px !important;
+}
+.menuRegister {
+  display: none;
+}
+.loginBtn {
+  display: none;
+  padding: 8px 15px;
+  gap: 10px;
+  width: 224px;
+  height: 40px;
+  background: #ffffff;
+  border: 1px solid #a31c20;
+  border-radius: 4px;
+  color: #a31c20;
+  font-family: iranSansBold;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  font-style: normal;
+}
+.registerBtn {
+  display: none;
+  background-color: #a31c20;
+  padding: 8px 16px;
+  border-radius: 4px;
+  color: #ffffff;
+  border: none;
+  font-style: normal;
+  font-family: iranSansBold;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+}
+.mobileMenuBtns {
+  height: 64px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+  padding: 8px 0px;
+  gap: 6px;
+  background-color: #52555c !important;
+  border-bottom: none !important;
+}
+.mobileMenuLoginBtn {
+  padding: 8px 15px;
+  gap: 10px;
+  width: 224px;
+  height: 40px;
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #a31c20;
+  border-radius: 4px;
+  font-family: iranSansBold;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  font-style: normal;
+}
+.mobileMenuRegisterBtn {
+  background-color: #a31c20;
+  padding: 8px 16px;
+  border-radius: 4px;
+  color: #ffffff;
+  border: none;
+  font-style: normal;
+  font-family: iranSansBold;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+}
+.dropdown-btn{
+  display: flex;
+  flex-direction: row;
+  align-content: space-between;
+  justify-content: space-between;
+  align-items: center;
+}
+.dropdown-btn::after {
+  content: "";
+  display: block;
+  float: left;
+  background-image: url(../img/navbar-arrow\ down.svg);
+  width: 24px;
+  height: 24px;
+}
+.aboutUs-dropdown-container {
+  display: none;
+
+}
+.aboutUs-dropdown-container li {
+  background-color: #787b86 !important;
+}
+.aboutUs-dropdown-container li:not(:last-child) {
+  border-bottom: 1px solid black;
+}
+.aboutUs-dropdown-container li a {
+  color: #ffffff;
+  font-family: inherit;
+}
+.moamelat-dropdown-container{
+  display: none;
+}
+.moamelat-dropdown-container li{
+  background-color: #A6ABBC !important;
+}
+.moamelat-dropdown-container li:not(:last-child) {
+  border-bottom: 1px solid black;
+}
+.moamelat-dropdown-container li a {
+  color: #ffffff;
+  font-family: inherit;
+}
+/*------------------------------------------------ </HEADER> -------------------------------------------------------*/
+
 /*------------------------------------------------ <MAIN FOOTER> -------------------------------------------------------*/
 
 .mainFooter {
-    width: 100%;
-    height: auto;
-    background-color: #26272a;
+  width: 100%;
+  height: auto;
+  background-color: #26272a;
+  display: flex;
+  flex-direction: column-reverse;
+  padding: 42px 16px;
+  gap: 42px;
+}
+
+.footerLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.footerInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.footerInfoItem {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+.footerInfoItem img {
+  width: 26px;
+  height: 24px;
+}
+.footerInfoItem p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.2px;
+  color: #ffffff;
+  margin: 0px;
+}
+.footerEnamad {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+}
+/* .footerRight{
     display: flex;
-    flex-direction: column-reverse;
-    padding: 42px 16px;
-    gap: 42px;
+  } */
+.footerList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.footerList h5 {
+  font-family: iranSansDemiBold;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0.2px;
+  color: #ffffff;
+  padding: 6px;
+  border-bottom: 1px solid #fbca0c;
+  display: block;
+  width: fit-content;
+  margin: 0px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.footerList a {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #ffffff;
+}
+
+/*------------------------------------------------ <//MAIN FOOTER> -------------------------------------------------------*/
+
+@media only screen and (min-width: 1250px) {
+  .mobileMenuBtns {
+    display: none;
   }
-  
-  .footerLeft {
+  /*------------------------------------------------ <HEADER> -------------------------------------------------------*/
+  .mainHeader {
+    height: 72px;
     display: flex;
-    flex-direction: column;
-    gap: 16px;
+    justify-content: space-between;
+    padding: 0px 100px;
   }
-  .footerInfo {
+  .mainHeader .logo {
+    display: none;
+  }
+  .desktopLogo {
+    display: inline-block;
+  }
+  .menuRegister {
+    display: block;
+  }
+  .mobileLogo {
+    display: none;
+  }
+  .mainNav {
+    width: 62%;
+    height: 100%;
     display: flex;
-    flex-direction: column;
-    gap: 24px;
+    align-items: center;
+    gap: 20px;
   }
-  .footerInfoItem {
-    display: flex;
-    flex-direction: row;
-    gap: 16px;
-  }
-  .footerInfoItem img {
-    width: 26px;
-    height: 24px;
-  }
-  .footerInfoItem p {
-    
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 24px;
-    letter-spacing: 0.2px;
-    color: #ffffff;
-    margin: 0px;
-  }
-  .footerEnamad {
+  .navLinks {
+    height: 100%;
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: space-evenly;
+    padding: 0px;
+    gap: 8px;
+    height: 40px;
   }
-  /* .footerRight{
-    display: flex;
-  } */
-  .footerList {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
+.navLinks li{
+  background-color: #ffffff;
+  border: none !important;
+  
+}
+.navLinks li a{
+  color: #121212;
+}
+  .mainHeader li {
+    float: left;
   }
-  .footerList h5 {
-    font-family: iranSansDemiBold;
-    font-weight: 600;
-    font-size: 20px;
-    line-height: 30px;
-    letter-spacing: 0.2px;
-    color: #ffffff;
-    padding: 6px;
-    border-bottom: 1px solid #fbca0c;
+  .mainHeader li a {
+    padding: 8px 7px !important;
+  }
+  .mainHeader .navLinks {
+    clear: none;
+    float: right;
+    max-height: none;
+  }
+  .mainHeader .menu-icon {
+    display: none;
+  }
+  .logo {
+    display: none;
+  }
+
+  .menuRegister {
+    display: flex;
+    gap: 8px;
+    float: left;
+    align-items: center;
+  }
+  .loginBtn {
     display: block;
-    width: fit-content;
-    margin: 0px;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
   }
-  .footerList a {
-    font-weight: 400;
-    font-size: 16px;
-    line-height: 24px;
-    color: #ffffff;
+  .registerBtn {
+    display: block;
   }
-  
-  /*------------------------------------------------ <//MAIN FOOTER> -------------------------------------------------------*/
-  
-
-
-  @media only screen and (min-width: 1250px) {
-
-  /*------------------------------------------------ <HEADER> -------------------------------------------------------*/
-    .mainHeader {
-        height: 72px;
-        display: flex;
-        justify-content: space-between;
-        padding: 0px 100px;
-      }
-      .mainHeader .logo {
-        display: none;
-      }
-      .desktopLogo {
-        display: inline-block;
-      }
-      .menuRegister {
-        display: block;
-      }
-      .mobileLogo {
-        display: none;
-      }
-      .mainNav {
-        width: 62%;
-        height: 100%;
-        display: flex;
-        align-items: center;
-        gap: 20px;
-      }
-      .navLinks {
-        height: 100%;
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        padding: 0px;
-        gap: 8px;
-        height: 40px;
-      }
-    
-      .mainHeader li {
-        float: left;
-      }
-      .mainHeader li a {
-        padding: 8px 7px !important;
-      }
-      .mainHeader .navLinks {
-        clear: none;
-        float: right;
-        max-height: none;
-      }
-      .mainHeader .menu-icon {
-        display: none;
-      }
-      .logo {
-        display: none;
-      }
-    
-      .menuRegister {
-        display: flex;
-        gap: 8px;
-        float: left;
-        align-items: center;
-      }
-      .loginBtn {
-        display: block;
-      }
-      .registerBtn {
-        display: block;
-      }
-      .topSlider {
-        gap: 42px;
-      }
-      /*------------------------------------------------ </HEADER> -------------------------------------------------------*/
-      /*------------------------------------------------ <MAIN FOOTER> -------------------------------------------------------*/
+  .topSlider {
+    gap: 42px;
+  }
+  /*------------------------------------------------ </HEADER> -------------------------------------------------------*/
+  /*------------------------------------------------ <MAIN FOOTER> -------------------------------------------------------*/
 
   .mainFooter {
     padding: 56px 100px;
@@ -372,4 +474,4 @@
   }
 
   /*------------------------------------------------ </MAIN FOOTER> -------------------------------------------------------*/
-  }
+}
