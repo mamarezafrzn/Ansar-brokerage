@@ -6,44 +6,128 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="../.././../css/Statics.css" />
     <link rel="stylesheet" href="./Ehraz-first-step.css" />
-    <link rel="stylesheet" href="../../../css/EhrazStatics.css">
+    <link rel="stylesheet" href="../../../css/EhrazStatics.css" />
     <!-- <script src="../progress.js" type="text/javascript" defer></script> -->
     <title>Document</title>
   </head>
   <body>
-    <header class="mainHeader">
-      <nav class="mainNav">
-        <img
-          class="desktopLogo"
-          src="../../../img/Logo.svg"
-          alt="desktop logo"
-        />
-        <a href="" class="logo"
-          ><img
-            class="mobileLogo"
-            src="../../../img/mobileLogo.svg"
-            alt="mobile logo"
-        /></a>
-        <input class="menu-btn" type="checkbox" id="menu-btn" />
+    <nav role="navigation" class="menu">
+      <input class="menu-btn" type="checkbox" id="menu-btn" />
+      <div class="hamburger">
         <label class="menu-icon" for="menu-btn"
-          ><span class="navicon"></span
-        ></label>
+          ><span class="navicon"></span>
+        </label>
+        <a href="./Index.html" class="mobileLogo"
+          ><img src="../../../img/mobileLogo.svg" alt=""
+        /></a>
+      </div>
 
-        <ul class="navLinks">
-          <li><a href="">خانه</a></li>
-          <li><a href="">درباره ما</a></li>
-          <li><a href="">اخبار</a></li>
-          <li><a href="">خدمات</a></li>
-          <li><a href="">شماره حساب</a></li>
-          <li><a href="">شعب</a></li>
-          <li><a href="">آموزش و رویداد</a></li>
-        </ul>
-      </nav>
+      <!-- <input type="checkbox" id="menu" /> -->
+      <a class="desktopLogo" href="../../../Index.html"
+        ><img src="../../../img/Logo.svg" alt=""
+      /></a>
+      <ul class="mainUl">
+        <li class="mobileMenuBtns">
+          <button class="mobileMenuLoginBtn">
+            ورود به سامانه معاملات برخط
+          </button>
+          <button class="mobileMenuRegisterBtn">ثبت نام</button>
+        </li>
+        <li><a href="../../../Index.html">خانه</a></li>
+        <li class="menu-hasdropdown">
+          <a href="#"
+            >درباره ما
+            <label title="toggle menu" for="about">
+              <img src="../../../img/navbar-arrow down.svg" alt="" />
+              <!-- <i class="fa fa-caret-down"></i> -->
+            </label>
+          </a>
+          <input type="checkbox" id="about" />
+          <ul class="menu-dropdown">
+            <li><a href="../../Contact-us/Contact-us.html">تماس با ما</a></li>
+            <li>
+              <a href="../../About-us/About-us.html"
+                >کارگزاری انصار در یک نگاه</a
+              >
+            </li>
+            <li><a href="../../Licences/Licences.html">مجوز ها</a></li>
+            <li><a href="../../Managers/Managers.html">هیئت مدیره</a></li>
+          </ul>
+        </li>
+        <li><a href="../../News/News.html">اخبار</a></li>
+        <li class="menu-hasdropdown">
+          <a href="#"
+            >خدمات
+            <label title="toggle menu" for="services">
+              <img src="../../../img/navbar-arrow down.svg" alt="" />
+            </label>
+          </a>
+          <input type="checkbox" id="services" />
+          <ul class="menu-dropdown">
+            <li class="menu-hasdropdown menu-hasflyout">
+              <a href=""
+                >معاملات بر خط
+                <label title="toggle menu" for="subServices">
+                  <img src="../../../img/navbar-arrow down.svg" alt="" />
+                  <!-- <i class="fa fa-caret-down menu-downicon"></i>
+                  <i class="fa fa-caret-right menu-righticon"></i> -->
+                </label>
+              </a>
+              <input type="checkbox" id="subServices" />
+              <ul class="menu-dropdown">
+                <li><a href="">درباره معاملات بر خط</a></li>
+                <li><a href="">قوانین و مقررات - دستور العمل</a></li>
+                <li><a href=""> همراه پلاس</a></li>
+                <li><a href="">سامانه معاملات بر خط</a></li>
+                <li><a href="">سامانه ثبت نام غیر حضوری</a></li>
+              </ul>
+            </li>
+            <li class="menu-hasdropdown menu-hasflyout">
+              <a href=""
+                >بورس کالا، انرژی و آتی
+                <label title="toggle menu" for="services">
+                  <img src="../../../img/navbar-arrow down.svg" alt="" />
+                  <!-- <i class="fa fa-caret-down menu-downicon"></i> -->
+                  <!-- <i class="fa fa-caret-right menu-righticon"></i> -->
+                </label>
+              </a>
+              <input type="checkbox" id="services" />
+              <ul class="menu-dropdown">
+                <li><a href=""></a></li>
+              </ul>
+            </li>
+            <li class="menu-hasdropdown menu-hasflyout">
+              <a href=""
+                >صندوق‌های سرمایه‌گذاری
+                <label title="toggle menu" for="services">
+                  <img src="../../../img/navbar-arrow down.svg" alt="" />
+                  <!-- <i class="fa fa-caret-down menu-downicon"></i> -->
+                  <!-- <i class="fa fa-caret-right menu-righticon"></i> -->
+                </label>
+              </a>
+              <input type="checkbox" id="services" />
+              <ul class="menu-dropdown">
+                <li><a href=""></a></li>
+              </ul>
+            </li>
+
+            <li><a href="">فرم‌های مورد نیاز</a></li>
+            <li><a href="">سامانه معاملات الکترونیک (آفلاین) </a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="../../AccountNumbers/AccountNumbers.html">شماره حساب</a>
+        </li>
+        <li><a href="../../Branches/Branches.html">شعب</a></li>
+        <li class="">
+          <a href="../../Courses/Courses.html">آموزش و رویداد</a>
+        </li>
+      </ul>
       <div class="menuRegister">
         <button class="loginBtn">ورود به سامانه معاملات برخط</button>
         <button class="registerBtn">ثبت نام</button>
       </div>
-    </header>
+    </nav>
 
     <main class="ehrazMainContainer">
       <h1 class="ehrazHeading">احراز هویت سرمایه‌گذاران حرفه‌ای</h1>
@@ -147,7 +231,7 @@
       </div>
     </footer>
   </body>
-<script src="../../../js/navDropDown.js"></script>
+  <script src="../../../js/navDropDown.js"></script>
   <!-- <script> -->
   <!-- // const stepCircles = document.querySelectorAll(".circle");
     // let currentActive = 1;

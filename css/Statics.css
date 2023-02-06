@@ -51,11 +51,324 @@ a {
   color: #121212;
 }
 /*------------------------------------------------ <HEADER> -------------------------------------------------------*/
-.mainHeader {
+.menu {
+  z-index: 10;
+  background-color: white !important;
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 56px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+}
+.menu-icon {
+  cursor: pointer;
+  display: flex;
+  float: right;
+  padding: 28px 20px;
+  position: relative;
+  user-select: none;
+  background-color: #fff !important;
+}
+.hamburger {
+  height: 58px;
+  display: none;
+}
+.hamburger .menu-icon .navicon {
+  background: #333;
+  display: block;
+  height: 2px;
+  position: relative;
+  transition: background 0.2s ease-out;
+  width: 18px;
+}
+.menu-icon .navicon:before,
+.menu-icon .navicon:after {
+  background: #333;
+  content: "";
+  display: block;
+  height: 100%;
+  position: absolute;
+  transition: all 0.2s ease-out;
+  width: 100%;
+}
+.hamburger .menu-icon .navicon:before {
+  top: 5px;
+}
+
+.hamburger .menu-icon .navicon:after {
+  top: -5px;
+}
+
+/* menu btn */
+
+.menu-btn {
+  display: none;
+}
+
+.menu-btn:checked .menu ul {
+  display: block !important;
+  min-height: 470px;
+}
+
+.menu-btn:checked ~ .hamburger .menu-icon .navicon {
+  background: transparent;
+}
+
+.menu-btn:checked ~ .hamburger .menu-icon .navicon:before {
+  transform: rotate(-45deg);
+}
+
+.menu-btn:checked ~ .hamburger .menu-icon .navicon:after {
+  transform: rotate(45deg);
+  top: 0px !important;
+}
+
+.menu-btn:checked ~ .hamburger .menu-icon:not(.steps) .navicon:before,
+.headmainHeaderer
+  .menu-btn:checked
+  ~ .hamburger
+  .menu-icon:not(.steps)
+  .navicon:after {
+  top: 0px !important;
+}
+.menu ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  height: 100vh;
+  overflow: scroll;
+}
+
+.menu,
+.menu a {
+  color: #121212;
+  text-decoration: none;
+}
+
+.menu a {
+  display: block;
+  white-space: nowrap;
+}
+.menu-dropdown{
+  height: auto !important;
+}
+.menu-dropdown,
+.menu input[type="checkbox"] {
+  display: none;
+}
+
+.menu label:hover {
+  cursor: pointer;
+}
+
+/* narrow styles */
+
+.menu > ul,
+.menu-righticon {
+  display: none;
+}
+.hamburger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.mobileLogo {
+  display: flex !important;
+}
+.menu-hasdropdown a label {
+  width: 100% !important;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+input[type="checkbox"]:checked ~ ul {
+  display: block;
+  -webkit-animation: grow 0.5s ease-in-out;
+  animation: grow 0.5s ease-in-out;
+}
+
+@-webkit-keyframes grow {
+  0% {
+    display: none;
+    opacity: 0;
+  }
+  50% {
+    display: block;
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes grow {
+  0% {
+    display: none;
+    opacity: 0;
+  }
+  50% {
+    display: block;
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family: "Roboto" sans-serif;
+  line-height: 1.5;
+}
+
+.menu-dropdown a {
+  padding: 15px 20px;
+  color: #fff;
+}
+.menu-dropdown li:not(:last-child) {
+  border-bottom: 1px solid #26272a;
+}
+/* narrow  */
+
+.desktopLogo {
+  display: none !important;
+}
+.menu > label {
+  background: black;
+  display: block;
+  padding: 15px 20px;
+  text-align: right;
+}
+.mainUl li {
+  border-bottom: 1px solid #a31c20;
+}
+.menu a {
+  padding: 15px 20px;
+}
+.mobileMenuBtns {
+  background-color: #52555c;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 6px;
+  border: none !important;
+}
+.menu > ul li:not(:first-child) {
+  background-color: #26272a;
+}
+
+.menu > ul li a {
+  color: #fff;
+  padding: 16px 8px;
+}
+.menu > ul li:last-child {
+  border-bottom: none !important;
+}
+.menu-hasdropdown a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.menu-dropdown li {
+  background-color: #787b86 !important;
+}
+/* .menu-hasdropdown a::after {
+    content: "";
+    background-image: url(../../Ansar/img/navbar-arrow\ down.svg);
+    position: relative;
+    display: inline-block;
+    left: 0px;
+  } */
+
+.menu-hasflyout > ul a {
+  background-color: #a6abbc;
+}
+
+.menuRegister {
+  display: none;
+}
+.loginBtn {
+  display: none;
+  padding: 8px 15px;
+  gap: 10px;
+  width: 224px;
+  height: 40px;
+  background: #ffffff;
+  border: 1px solid #a31c20;
+  border-radius: 4px;
+  color: #a31c20;
+  font-family: iranSansBold;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  font-style: normal;
+}
+.registerBtn {
+  display: none;
+  background-color: #a31c20;
+  padding: 8px 16px;
+  border-radius: 4px;
+  color: #ffffff;
+  border: none;
+  font-style: normal;
+  font-family: iranSansBold;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+}
+.mobileMenuBtns {
+  height: 64px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  justify-items: center;
+  padding: 8px 0px;
+  gap: 6px;
+  background-color: #52555c !important;
+  border-bottom: none !important;
+}
+.mobileMenuLoginBtn {
+  padding: 8px 15px;
+  gap: 10px;
+  width: 224px;
+  height: 40px;
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #a31c20;
+  border-radius: 4px;
+  font-family: iranSansBold;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  font-style: normal;
+}
+.mobileMenuRegisterBtn {
+  background-color: #a31c20;
+  padding: 8px 16px;
+  border-radius: 4px;
+  color: #ffffff;
+  border: none;
+  font-style: normal;
+  font-family: iranSansBold;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+}
+/* .mainHeader {
   width: 100%;
   min-height: 56px;
   background-color: #ffffff;
-  /* position: fixed; */
+ 
   z-index: 3;
   position: sticky;
   top: 0;
@@ -91,10 +404,7 @@ a {
   text-decoration: none;
   color: #ffffff;
 }
-/* .mainHeader li a:hover,
-.mainHeader .menu-btn:hover {
-  background-color: #f4f4f4;
-} */
+
 .mainHeader .logo {
   display: block;
   float: left;
@@ -105,7 +415,7 @@ a {
 .mainHeader .navLinks {
   clear: both;
   max-height: 0;
-  /* height: auto; */
+
   overflow-y: scroll;
   transition: max-height 0.2s ease-out;
 }
@@ -113,7 +423,7 @@ a {
 .navLinks li:not(:last-child) {
   border-bottom: 1px solid #a31c20;
 }
-.navLinks li{
+.navLinks li {
   background-color: #26272a;
 }
 .mainHeader .menu-icon {
@@ -150,7 +460,7 @@ a {
   top: -5px;
 }
 
-/* menu btn */
+
 
 .mainHeader .menu-btn {
   display: none;
@@ -248,7 +558,7 @@ a {
   font-size: 16px;
   line-height: 24px;
 }
-.dropdown-btn{
+.dropdown-btn {
   display: flex;
   flex-direction: row;
   align-content: space-between;
@@ -265,7 +575,6 @@ a {
 }
 .aboutUs-dropdown-container {
   display: none;
-
 }
 .aboutUs-dropdown-container li {
   background-color: #787b86 !important;
@@ -277,11 +586,11 @@ a {
   color: #ffffff;
   font-family: inherit;
 }
-.moamelat-dropdown-container{
+.moamelat-dropdown-container {
   display: none;
 }
-.moamelat-dropdown-container li{
-  background-color: #A6ABBC !important;
+.moamelat-dropdown-container li {
+  background-color: #a6abbc !important;
 }
 .moamelat-dropdown-container li:not(:last-child) {
   border-bottom: 1px solid black;
@@ -289,7 +598,8 @@ a {
 .moamelat-dropdown-container li a {
   color: #ffffff;
   font-family: inherit;
-}
+} */
+
 /*------------------------------------------------ </HEADER> -------------------------------------------------------*/
 
 /*------------------------------------------------ <MAIN FOOTER> -------------------------------------------------------*/
@@ -371,14 +681,68 @@ a {
 /*------------------------------------------------ <//MAIN FOOTER> -------------------------------------------------------*/
 
 @media only screen and (min-width: 1250px) {
+  
   .mobileMenuBtns {
+    display: none !important;
+  }
+  .desktopLogo {
+    display: inline-block !important;
+  }
+  .hamburger {
     display: none;
   }
-  .dropdown-btn::after{
+  .menu > ul li {
+    background-color: #fff !important;
+    border: none;
+  }
+  /* .dropdown-btn::after {
     display: none;
   }
+  .dropdown-btn ul{
+    display: none;
+  }
+  .dropdown-btn ul {
+    top: 72px;
+    flex-direction: column;
+    background-color: #52555c;
+    position: absolute;
+    width: 267px;
+    z-index: 1;
+    border: 1px solid #26272a;
+    box-shadow: 3px 4px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 0px 0px 8px 8px;
+  }
+  .dropdown-btn ul li {
+    padding: 16px 10px;
+    background-color: transparent !important;
+  }
+  .dropdown-btn ul li:not(:last-child) {
+    border-bottom: 1px solid #26272a !important;
+  }
+  .dropdown-btn ul li a {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #ffffff;
+  }
+  .dropdown-btn:hover ul {
+    display: flex;
+  }
+.menu-has-dropDown{
+  position: relative !important;
+}
+.menu-has-dropDown:hover > ul{
+  display: block;
+}
+.menu-has-dropDown > ul {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #035e8d;
+} */
+
   /*------------------------------------------------ <HEADER> -------------------------------------------------------*/
-  .mainHeader {
+  /* .mainHeader {
     height: 72px;
     display: flex;
     justify-content: space-between;
@@ -404,7 +768,7 @@ a {
     gap: 20px;
   }
   .navLinks {
-    height: 100%;
+    height: 100% !important;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -412,14 +776,17 @@ a {
     gap: 8px;
     height: 40px;
   }
-.navLinks li{
-  background-color: #ffffff;
-  border: none !important;
-  
-}
-.navLinks li a{
-  color: #121212;
-}
+  .navLinks li {
+    height: 100%;
+    background-color: #ffffff;
+    border: none !important;
+  }
+  .navLinks li a {
+    height: 100%;
+    color: #121212;
+    display: flex;
+    align-items: center;
+  }
   .mainHeader li {
     float: left;
   }
@@ -436,12 +803,106 @@ a {
   }
   .logo {
     display: none;
+  } */
+  .menu {
+    padding: 0px 100px;
+    display: flex;
+    flex-direction: row !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+    height: 72px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.03);
+  }
+  .mobileLogo {
+    display: none !important;
+  }
+  .menu > label,
+  input[type="checkbox"] {
+    display: none;
+  }
+  .menu-hasdropdown a label {
+    display: none !important;
+  }
+  .menu ul{
+    overflow: visible;
+  }
+
+  .menu ul a {
+    padding: 8px 7px;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: #121212 !important;
+    height: 70%;
+  }
+  .navActive{
+    border: 1px solid #a31c20;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+  }
+
+  .menu > ul {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+    height: 100%;
+  }
+  .menu > ul > li {
+    display: flex;
+    align-items: center;
+    height: 100%;
+  }
+  .menu-dropdown {
+    width: 267px !important;
+    background-color: #52555c !important;
+    border: 1px solid #26272a !important;
+    box-shadow: 3px 4px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 0px 0px 8px 8px;
+  }
+  .menu-dropdown li a {
+    color: #fff !important;
+    background-color: transparent !important;
+    padding: 16px 10px;
+    font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+  }
+  .menu-hasdropdown {
+    position: relative;
+  }
+  .menu-hasdropdown .menu-dropdown li {
+    background-color: transparent !important;
+  }
+  .menu-hasdropdown:hover > ul {
+    display: block;
+    -webkit-animation: grow 0.5s ease-in-out;
+    animation: grow 0.5s ease-in-out;
+  }
+
+  .menu-hasdropdown > ul {
+    position: absolute;
+    top: 100%;
+    right: 0;
+  }
+  .mobileMenuBtns {
+    display: none;
+  }
+  .menu-hasflyout > ul {
+    right: 100%;
+    top: 0;
+    background-color: #a6abbc !important;
+  }
+
+  .menu-hasflyout .menu-downicon {
+    display: none;
   }
 
   .menuRegister {
     display: flex;
     gap: 8px;
-    float: left;
+    margin-right: auto;
     align-items: center;
   }
   .loginBtn {
