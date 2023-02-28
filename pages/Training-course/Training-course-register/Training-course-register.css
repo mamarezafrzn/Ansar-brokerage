@@ -1,0 +1,76 @@
+.mainContainer {
+  padding: 80px 16px;
+}
+.mainTCRContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  padding: 32px 42px;
+  gap: 42px;
+  width: 100%;
+  min-height: 190px;
+  box-shadow: 3px 4px 4px rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+}
+.mainTCRContainer.successful {
+  border: 2px solid #408645;
+}
+.mainTCRContainer.failed {
+  border: 2px solid #787b86;
+}
+.mainTCRContainer p {
+  font-family: iranSansMedium;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 42px;
+  margin: 0px;
+}
+.registerMsgContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+.registerMsgContainer p {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 42px;
+  margin: 0px;
+}
+.registerMsgContainer.successful p {
+  color: #408645;
+}
+.registerMsgContainer.failed p {
+  color: #b72e29;
+}
+.ReturnToRegisterPara {
+  font-family: iranSansBold;
+  text-align: center;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+}
+.ReturnToRegisterPara button {
+  padding: 8px;
+  background: #a31c20;
+  border-radius: 8px;
+  border: none;
+  color: #fff;
+  margin: 0px 14px 0px 14px;
+  width: 74px;
+height: 40px;
+}
+@media only screen and (min-width: 1250px) {
+  .mainContainer {
+    padding: 160px 100px;
+  }
+  .mainTCRContainer {
+    width: 70%;
+  }
+  .mainTCRContainer p {
+    font-size: 28px;
+  }
+  .registerMsgContainer p {
+    font-size: 28px;
+  }
+}

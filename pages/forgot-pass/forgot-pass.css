@@ -1,0 +1,89 @@
+.mainContainer {
+    padding: 80px 16px;
+  }
+  .formContainer {
+    width: 100%;
+    margin: auto;
+    padding: 32px 20px;
+    border: 1px solid #d3d7e4;
+    border-radius: 8px;
+    box-shadow: 3px 3px 4px rgba(0, 0, 0, 0.2);
+    text-align: center;
+  }
+  .formContainer h3 {
+    font-family: iranSansBold;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 36px;
+    margin-top: 0px;
+  }
+  .formContainer form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 42px;
+  }
+  .inputContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 100%;
+  }
+  .inputContainer label {
+    font-family: iranSansBold;
+    color: #26272a;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 36px;
+  }
+  .inputContainer input {
+    padding: 10px;
+    border: 1px solid #d3d7e4;
+    border-radius: 8px;
+    width: 100%;
+  }
+  .inputContainer input::placeholder {
+    font-family: iranSansMedium;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 36px;
+    color: #d3d7e4;
+  }
+  .inputContainer input::-moz-placeholder {
+    font-family: iranSansMedium;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 36px;
+    color: #d3d7e4;
+  }
+  .inputContainer input::-webkit-input-placeholder {
+    font-family: iranSansMedium;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 36px;
+    color: #d3d7e4;
+  }
+  .formContainer form button {
+    padding: 10px;
+    background: #a31c20;
+    border-radius: 8px;
+    border: none;
+    color: #fff !important;
+    width: 100%;
+    text-align: center;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 36px;
+  }
+  @media only screen and (min-width: 1250px) {
+    .mainContainer {
+      padding: 160px 100px;
+    }
+    .formContainer{
+      width: 70%;
+    }
+  }
+  

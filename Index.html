@@ -4,10 +4,30 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./css/Index.css" />
     <link rel="stylesheet" href="./css/Statics.css" />
     <link rel="stylesheet" href="./css/CoursesStatics.css" />
+    <link rel="stylesheet" href="./css/registerModal.css" />
+    <link
+      rel="stylesheet"
+      href="./OwlCarousel2-2.3.4/dist/assets/owl.carousel.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="./OwlCarousel2-2.3.4/dist/assets/owl.theme.default.min.css"
+    />
+    <!-- <link
+    rel="stylesheet"
+    type="text/css"
+    href="./slick-1.8.1/slick/slick.css"
+    />
+    <link
+    rel="stylesheet"
+    type="text/css"
+    href="./slick-1.8.1/slick/slick-theme.css"
+    /> -->
+    <link rel="stylesheet" href="./css/Index.css" />
     <script src="./js/jquery-3.6.3.min.js"></script>
+    <script src="./OwlCarousel2-2.3.4/dist/owl.carousel.min.js"></script>
 
     <title>کارگزاری انصار</title>
   </head>
@@ -18,11 +38,15 @@
         <label class="menu-icon" for="menu-btn"
           ><span class="navicon"></span>
         </label>
-        <a href="./Index.html" class="mobileLogo"><img src="./img/mobileLogo.svg" alt=""></a>
+        <a href="./Index.html" class="mobileLogo"
+          ><img src="./img/mobileLogo.svg" alt=""
+        /></a>
       </div>
 
       <!-- <input type="checkbox" id="menu" /> -->
-      <a class="desktopLogo" href="./Index.html"><img src="./img/Logo.svg" alt=""></a>
+      <a class="desktopLogo" href="./Index.html"
+        ><img src="./img/Logo.svg" alt=""
+      /></a>
       <ul class="mainUl">
         <li class="mobileMenuBtns">
           <button class="mobileMenuLoginBtn">
@@ -30,19 +54,41 @@
           </button>
           <button class="mobileMenuRegisterBtn">ثبت نام</button>
         </li>
+        <li class="menu-hasdropdown mobile-user-loggedIn">
+          <a href="#"
+            ><img src="./img/account-circle.svg" />پهلوان صادق
+            <label title="toggle menu" for="about">
+              <img src="./img/navbar-arrow down.svg" alt="" />
+              <!-- <i class="fa fa-caret-down"></i> -->
+            </label>
+          </a>
+          <input type="checkbox" id="about" />
+          <ul class="menu-dropdown mobile-user-loggedIn-dropDown">
+            <li>
+              <a href="./pages/Contact-us/Contact-us.html"><img src="./img/local-library.svg"/>دوره های من</a>
+            </li>
+            <li>
+              <a href="./pages/About-us/About-us.html"><img src="./img/clear.svg"/>خروج</a>
+            </li>
+          </ul>
+        </li>
         <li><a href="./Index.html">خانه</a></li>
         <li class="menu-hasdropdown">
           <a href="#"
             >درباره ما
             <label title="toggle menu" for="about">
-              <img src="./img/navbar-arrow down.svg" alt="">
+              <img src="./img/navbar-arrow down.svg" alt="" />
               <!-- <i class="fa fa-caret-down"></i> -->
             </label>
           </a>
           <input type="checkbox" id="about" />
           <ul class="menu-dropdown">
             <li><a href="./pages/Contact-us/Contact-us.html">تماس با ما</a></li>
-            <li><a href="./pages/About-us/About-us.html">کارگزاری انصار در یک نگاه</a></li>
+            <li>
+              <a href="./pages/About-us/About-us.html"
+                >کارگزاری انصار در یک نگاه</a
+              >
+            </li>
             <li><a href="./pages/Licences/Licences.html">مجوز ها</a></li>
             <li><a href="./pages/Managers/Managers.html">هیئت مدیره</a></li>
           </ul>
@@ -52,7 +98,7 @@
           <a href="#"
             >خدمات
             <label title="toggle menu" for="services">
-              <img src="./img/navbar-arrow down.svg" alt="">
+              <img src="./img/navbar-arrow down.svg" alt="" />
             </label>
           </a>
           <input type="checkbox" id="services" />
@@ -61,7 +107,7 @@
               <a href=""
                 >معاملات بر خط
                 <label title="toggle menu" for="subServices">
-                  <img src="./img/navbar-arrow down.svg" alt="">
+                  <img src="./img/navbar-arrow down.svg" alt="" />
                   <!-- <i class="fa fa-caret-down menu-downicon"></i>
                   <i class="fa fa-caret-right menu-righticon"></i> -->
                 </label>
@@ -79,7 +125,7 @@
               <a href=""
                 >بورس کالا، انرژی و آتی
                 <label title="toggle menu" for="services">
-                  <img src="./img/navbar-arrow down.svg" alt="">
+                  <img src="./img/navbar-arrow down.svg" alt="" />
                   <!-- <i class="fa fa-caret-down menu-downicon"></i> -->
                   <!-- <i class="fa fa-caret-right menu-righticon"></i> -->
                 </label>
@@ -93,7 +139,7 @@
               <a href=""
                 >صندوق‌های سرمایه‌گذاری
                 <label title="toggle menu" for="services">
-                  <img src="./img/navbar-arrow down.svg" alt="">
+                  <img src="./img/navbar-arrow down.svg" alt="" />
                   <!-- <i class="fa fa-caret-down menu-downicon"></i> -->
                   <!-- <i class="fa fa-caret-right menu-righticon"></i> -->
                 </label>
@@ -108,15 +154,92 @@
             <li><a href="">سامانه معاملات الکترونیک (آفلاین) </a></li>
           </ul>
         </li>
-        <li><a href="./pages/AccountNumbers/AccountNumbers.html">شماره حساب</a></li>
+        <li>
+          <a href="./pages/AccountNumbers/AccountNumbers.html">شماره حساب</a>
+        </li>
         <li><a href="./pages/Branches/Branches.html">شعب</a></li>
-        <li class=""><a href="./pages/Courses/Courses.html">آموزش و رویداد</a></li>
+        <li class="">
+          <a href="./pages/Courses/Courses.html">آموزش و رویداد</a>
+        </li>
       </ul>
       <div class="menuRegister">
         <button class="loginBtn">ورود به سامانه معاملات برخط</button>
-        <button class="registerBtn">ثبت نام</button>
+        <button class="not-loggedIn registerBtn">ثبت نام</button>
+        <div class="user-loggedIn-hoverable">
+          <button class="registerBtn user-loggedIn">
+            <img src="./img/account-circle.svg" alt="profile" />
+            <p>پهلوان صادق</p>
+          </button>
+          <div class="user-profile-dropDown">
+            <a href=""
+              ><img src="./img/local-library.svg" alt="" />
+              <p>دوره های من</p></a
+            >
+            <a href=""
+              ><img src="./img/clear.svg" alt="" />
+              <p>خروج</p></a
+            >
+          </div>
+        </div>
       </div>
     </nav>
+    <div class="register-modal signUp-modal">
+      <div class="formContainer">
+        <h3>فرم ثبت نام</h3>
+        <form action="">
+          <div class="inputContainer">
+            <label for="">نام</label><input type="text" placeholder="اصغر" />
+          </div>
+          <div class="inputContainer">
+            <label for="">نام خانوادگی</label
+            ><input type="text" placeholder="اصغری" />
+          </div>
+          <div class="inputContainer">
+            <label for="">شماره تماس</label
+            ><input type="text" placeholder="09120212233" />
+          </div>
+          <div class="inputContainer">
+            <label for="">کد ملی</label
+            ><input type="text" placeholder="044 011 0221" />
+          </div>
+          <button type="submit">ثبت اطلاعات</button>
+        </form>
+      </div>
+    </div>
+    <div class="register-modal login-modal">
+      <div class="formContainer">
+        <img src="./img/close.svg" alt="" />
+        <h3>ورود به حساب کاربری</h3>
+        <form action="">
+          <div class="inputContainer">
+            <label for="">نام کاربری</label
+            ><input type="text" placeholder="اصغر" />
+          </div>
+          <div class="inputContainer">
+            <label for="">رمز عبور</label
+            ><input type="text" placeholder="اصغری" />
+          </div>
+
+          <a href="">رمز عبور خود را فراموش کردم</a>
+          <button type="submit">ورود</button>
+        </form>
+      </div>
+    </div>
+    <div class="register-modal forgot-pass-modal">
+      <div class="formContainer">
+        <img src="./img/close.svg" alt="" />
+        <h3>بازیابی رمز عبور</h3>
+        <form action="">
+          <div class="inputContainer">
+            <label for="">آدرس ایمیل</label
+            ><input type="text" placeholder="اصغر" />
+          </div>
+          <button type="submit">ارسال لینک</button>
+        </form>
+      </div>
+    </div>
+    <!-- <div class="loginModal"></div> -->
+
     <section class="sliderSectionContainer">
       <div class="autoSlider">
         <section class="img-slider">
@@ -388,7 +511,9 @@
           آور خواهد بود
         </p>
       </div>
-      <div class="logosContainer scrollable">
+
+      <!-- <div class="autoplay logosContainer scrollable"> -->
+      <div class="owl-carousel autoplayContainer">
         <a href=""><img src="./img/07.svg" alt="" /></a>
         <a href=""><img src="./img/01.svg" alt="" /></a>
         <a href=""> <img src="./img/02.svg" alt="" /></a>
@@ -398,6 +523,17 @@
         <a href=""><img src="./img/06.svg" alt="" /></a>
         <a href=""> <img src="./img/07.svg" alt="" /></a>
       </div>
+
+      <!-- <div class="owl-carousel autoplatContainer">
+        <div href=""><img src="./img/07.svg" alt="" /></div>
+        <div href=""><img src="./img/01.svg" alt="" /></div>
+        <div href=""> <img src="./img/02.svg" alt="" /></div>
+        <div href=""><img src="./img/03.svg" alt="" /></div>
+        <div href=""><img src="./img/04.svg" alt="" /></div>
+        <div href=""> <img src="./img/05.svg" alt="" /></div>
+        <div href=""><img src="./img/06.svg" alt="" /></div>
+        <div href=""> <img src="./img/07.svg" alt="" /></div>
+      </div> -->
     </section>
     <footer class="mainFooter">
       <div class="footerRight">
@@ -449,7 +585,35 @@
     </footer>
   </body>
 
-  <script src="./js/scrollable.js"></script>
-  <script src="./js/AutimaticSlider.js"></script>
+  <!-- <script src="./js/scrollable.js"></script> -->
+
+  <script type="text/javascript">
+    var owl = $(".owl-carousel");
+    $(document).ready(function () {
+      //     $(".autoplay").slick({
+      //   slidesToShow: 3,
+      //   slidesToScroll: 1,
+      //   autoplay: true,
+      //   autoplaySpeed: 2000,
+      // });
+      owl.owlCarousel({
+        items: 4,
+        loop: true,
+        margin: 10,
+        autoplay: true,
+        autoplayTimeout: 4000,
+        autoplayHoverPause: true,
+      });
+      $(".play").on("click", function () {
+        owl.trigger("play.owl.autoplay", [1000]);
+      });
+      $(".stop").on("click", function () {
+        owl.trigger("stop.owl.autoplay");
+      });
+    });
+  </script>
+  <!-- <script src="./js/jquery-migrate-1.2.1.min.js"></script>
+    <script src="./slick-1.8.1/slick/slick.min.js"></script> -->
+  <!-- <script src="./js/AutimaticSlider.js"></script> -->
   <script src="./js/navDropDown.js"></script>
 </html>

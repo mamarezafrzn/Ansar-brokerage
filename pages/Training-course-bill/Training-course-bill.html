@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/Statics.css">
+    <link rel="stylesheet" href="./Training-course-bill.css">
+    <title>صورت حساب</title>
+</head>
+<body>
+    <nav role="navigation" class="menu">
+        <input class="menu-btn" type="checkbox" id="menu-btn" />
+        <div class="hamburger">
+          <label class="menu-icon" for="menu-btn"
+            ><span class="navicon"></span>
+          </label>
+          <a href="./Index.html" class="mobileLogo"
+            ><img src="../../img/mobileLogo.svg" alt=""
+          /></a>
+        </div>
+    
+        <!-- <input type="checkbox" id="menu" /> -->
+        <a class="desktopLogo" href="./Index.html"
+          ><img src="../../img/Logo.svg" alt=""
+        /></a>
+        <ul class="mainUl">
+          <li class="mobileMenuBtns">
+            <button class="mobileMenuLoginBtn">
+              ورود به سامانه معاملات برخط
+            </button>
+            <button class="mobileMenuRegisterBtn">ثبت نام</button>
+          </li>
+          <li><a href="../../Index.html">خانه</a></li>
+          <li class="menu-hasdropdown">
+            <a href="#"
+              >درباره ما
+              <label title="toggle menu" for="about">
+                <img src="../../img/navbar-arrow down.svg" alt="" />
+                <!-- <i class="fa fa-caret-down"></i> -->
+              </label>
+            </a>
+            <input type="checkbox" id="about" />
+            <ul class="menu-dropdown">
+              <li><a href="../Contact-us/Contact-us.html">تماس با ما</a></li>
+              <li>
+                <a href="../About-us/About-us.html">کارگزاری انصار در یک نگاه</a>
+              </li>
+              <li ><a href="../Licences/Licences.html">مجوز ها</a></li>
+              <li class="active"><a href="../Managers/Managers.html">هیئت مدیره</a></li>
+            </ul>
+          </li>
+          <li><a href="../News/News.html">اخبار</a></li>
+          <li class="menu-hasdropdown">
+            <a href="#"
+              >خدمات
+              <label title="toggle menu" for="services">
+                <img src="../../img/navbar-arrow down.svg" alt="" />
+              </label>
+            </a>
+            <input type="checkbox" id="services" />
+            <ul class="menu-dropdown">
+              <li class="menu-hasdropdown menu-hasflyout">
+                <a href=""
+                  >معاملات بر خط
+                  <label title="toggle menu" for="subServices">
+                    <img src="../../img/navbar-arrow down.svg" alt="" />
+                    <!-- <i class="fa fa-caret-down menu-downicon"></i>
+                    <i class="fa fa-caret-right menu-righticon"></i> -->
+                  </label>
+                </a>
+                <input type="checkbox" id="subServices" />
+                <ul class="menu-dropdown">
+                  <li><a href="">درباره معاملات بر خط</a></li>
+                  <li><a href="">قوانین و مقررات - دستور العمل</a></li>
+                  <li><a href=""> همراه پلاس</a></li>
+                  <li><a href="">سامانه معاملات بر خط</a></li>
+                  <li><a href="">سامانه ثبت نام غیر حضوری</a></li>
+                </ul>
+              </li>
+              <li class="menu-hasdropdown menu-hasflyout">
+                <a href=""
+                  >بورس کالا، انرژی و آتی
+                  <label title="toggle menu" for="services">
+                    <img src="../../img/navbar-arrow down.svg" alt="" />
+                    <!-- <i class="fa fa-caret-down menu-downicon"></i> -->
+                    <!-- <i class="fa fa-caret-right menu-righticon"></i> -->
+                  </label>
+                </a>
+                <input type="checkbox" id="services" />
+                <ul class="menu-dropdown">
+                  <li><a href=""></a></li>
+                </ul>
+              </li>
+              <li class="menu-hasdropdown menu-hasflyout">
+                <a href=""
+                  >صندوق‌های سرمایه‌گذاری
+                  <label title="toggle menu" for="services">
+                    <img src="../../img/navbar-arrow down.svg" alt="" />
+                    <!-- <i class="fa fa-caret-down menu-downicon"></i> -->
+                    <!-- <i class="fa fa-caret-right menu-righticon"></i> -->
+                  </label>
+                </a>
+                <input type="checkbox" id="services" />
+                <ul class="menu-dropdown">
+                  <li><a href=""></a></li>
+                </ul>
+              </li>
+    
+              <li><a href="">فرم‌های مورد نیاز</a></li>
+              <li><a href="">سامانه معاملات الکترونیک (آفلاین) </a></li>
+            </ul>
+          </li>
+          <li><a href="../AccountNumbers/AccountNumbers.html">شماره حساب</a></li>
+          <li ><a href="../Branches/Branches.html">شعب</a></li>
+          <li class=""><a class="navActive" href="../Courses/Courses.html">آموزش و رویداد</a></li>
+        </ul>
+        <div class="menuRegister">
+          <button class="loginBtn">ورود به سامانه معاملات برخط</button>
+          <button class="registerBtn">ثبت نام</button>
+        </div>
+      </nav>
+    
+      <main class="mainContainer">
+        <div class="billContainer">
+            <div class="bill-detail">
+                <h3>کلاس تحلیل تکنیکال بازار  بورس</h3>
+                <p>استاد: شهریار پهلوان صادق</p>
+                <p>هزینه کلاس: 200 هزار تومان</p>
+                <div>
+                    <label for="">کد تخفیف:</label>
+                    <input type="text">
+                </div>
+            </div>
+            <div class="total-price">
+                <p> ارزش افزوده: به مبلغ 25 هزار تومان</p>
+                <p>هزینه کل: 175 هزارتومان</p>
+                <button>پرداخت آنلاین</button>
+            </div>
+        </div>
+      </main>
+
+
+      <footer class="mainFooter">
+        <div class="footerRight">
+          <div class="footerList">
+            <h5>خدمات</h5>
+            <a href="">احراز هویت سرمایه‌گذار حرفه‌ای</a
+            ><a href="">اخذ کد معاملاتی بورس کالا</a><a href="">معاملات بر خط</a
+            ><a href="">فرم‌های مورد نیاز</a><a href="">سامانه معاملات آتی</a
+            ><a href="">ثبت نام غیرحضوری</a><a href="">صندوق سرمایه گذاری</a>
+          </div>
+          <div class="footerList">
+            <h5>سایت</h5>
+            <a href="">سامانه معاملات آتی</a><a href="">معاملات بر خط</a
+            ><a href="">ثبت نام غیرحضوری</a
+            ><a href="">احراز هویت سرمایه‌گذار حرفه‌ای</a>
+          </div>
+          <div class="footerList">
+            <h5>لینک‌های کوتاه</h5>
+            <a href="">سامانه معاملات آتی</a
+            ><a href="">احراز هویت سرمایه‌گذار حرفه‌ای</a
+            ><a href="">اخذ کد معاملاتی بورس کالا</a><a href="">معاملات بر خط</a
+            ><a href="">ثبت نام غیرحضوری</a><a href="">فرم‌های مورد نیاز</a
+            ><a href="">صندوق سرمایه گذاری</a>
+          </div>
+        </div>
+        <div class="footerLeft">
+          <div class="footerInfo">
+            <div class="footerInfoItem">
+              <img src="../../img/building.svg" alt="" />
+              <p>
+                تهران خیابان نلسون ماندلا(جردن) بالاتر از میرداماد خیابان تابان
+                غربی پلاک ۵۹
+              </p>
+            </div>
+            <div class="footerInfoItem">
+              <img src="../../img/phone.svg" alt="" />
+              <p style="direction: ltr">۰۲۱- ۴۳۳۶۴</p>
+            </div>
+            <div class="footerInfoItem">
+              <img src="../../img/email.svg" alt="" />
+              <p>info@ansarbankbroker.ir</p>
+            </div>
+          </div>
+          <div class="footerEnamad">
+            <img src="../../img/enamad.svg" alt="" />
+            <img src="../../img/enamad1.svg" alt="" />
+          </div>
+        </div>
+      </footer>
+</body>
+</html>

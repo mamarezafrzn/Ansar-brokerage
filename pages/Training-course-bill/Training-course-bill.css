@@ -1,0 +1,87 @@
+.mainContainer {
+  padding: 80px 16px;
+}
+
+.billContainer {
+  width: 100%;
+  margin: auto;
+  padding: 24px 20px;
+  border: 1px solid #d3d7e4;
+  box-shadow: 3px 4px 4px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  text-align: center;
+}
+.bill-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #aeb2c6;
+  margin-bottom: 32px;
+}
+.bill-detail h3 {
+  margin: 0px 0px 10px 0px;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  font-family: iranSansBold;
+}
+.bill-detail p {
+  margin: 0px;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+  font-family: iranSansMedium;
+}
+.bill-detail div {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.bill-detail div label {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+  font-family: iranSansMedium;
+}
+.bill-detail div input {
+  width: 30%;
+  padding: 8px;
+  border: 1px solid #aeb2c6;
+  border-radius: 8px;
+}
+.total-price {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-bottom: 16px;
+}
+.total-price p {
+  margin: 0px; 
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+  font-family: iranSansMedium;
+}
+.total-price button {
+  border: none;
+  width: 100%;
+  color: #fff;
+  padding: 10px;
+  background: #a31c20;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  font-family: iranSansBold;
+}
+@media only screen and (min-width: 1250px) {
+  .mainContainer {
+    padding: 160px 100px;
+  }
+  .billContainer {
+    width: 35%;
+  }
+}

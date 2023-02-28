@@ -1,0 +1,99 @@
+.LicencesCardContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.licenceCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 10px;
+  gap: 24px;
+  border: 1px solid #d3d7e4;
+  border-radius: 8px;
+}
+.licenceCard p {
+  margin: 0px;
+  font-family: iranSansMedium;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+}
+.licencesHeader {
+  display: none;
+}
+.licencesContainer h5 {
+  margin-top: 0px;
+  font-family: iranSansMedium;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 36px;
+}
+.licenceCode{
+    display: block;
+    width: 100%;
+}
+.licenceCode button {
+    width: -webkit-fill-available;
+  padding: 10px;
+  border: 1px solid #a31c20;
+  color: #a31c20;
+  background-color: transparent;
+  border-radius: 8px;
+}
+.licenceID{
+    text-align: center;
+}
+@media only screen and (min-width: 1250px) {
+  .LicencesCardContainer {
+    gap: 0px;
+  }
+  .licenceCard {
+    flex-direction: row;
+    justify-content: space-around;
+    border-top: none;
+    border-radius: 0px;
+    padding: 12px 14px;
+  }
+  .licenceCard:last-child {
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+  }
+
+  .licenceCard p {
+    padding: 10px;
+    display: inline-block;
+    width: 33.33%;
+    text-align: center;
+  }
+  .licencesHeader {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    height: 50px;
+    color: #fff;
+    border: none;
+    border-top-right-radius: 8px;
+    border-top-left-radius: 8px;
+    background-color: #a31c20;
+  }
+  .licencesHeader p {
+    margin: 0px;
+    display: inline-block;
+    width: 33.33%;
+    text-align: center;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: iranSansDemiBold;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+  }
+  .licencesHeader p:not(:first-child) {
+    border-right: 1px solid #fff;
+  }
+}
