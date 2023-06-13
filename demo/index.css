@@ -1,0 +1,151 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  direction: rtl;
+  text-align: right;
+}
+* {
+  box-sizing: border-box;
+}
+.DELnavBar {
+  width: 100vw;
+  height: 60px;
+  background-color: rgb(83, 113, 103);
+  text-align: center;
+  padding: 20px;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.sliderContainer {
+  width: 100%;
+  min-height: 500px;
+  padding: 60px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 16px;
+  background-color: #ffffff;
+  background-image: url(./low-angle-grayscale-shot-business-buildings-with-cloudy-sky-background\ 4.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.sliderContainer h3 {
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 36px;
+  text-align: right;
+  /* color: #121212; */
+  color: #fff;
+  margin-top: 0px;
+}
+
+.contentContainer{
+    padding: 60px 16px; 
+}
+
+.mainSectionHedear {
+  min-height: 200px;
+}
+/* .mainSectionHedearTitle {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 20px;
+
+} */
+.mainSectionHedear h4 {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 30px;
+  text-align: right;
+  color: #fff;
+  margin: 0px;
+  display: inline-block;
+  background-color: rgb(164, 0, 0);
+  padding: 10px;
+}
+.mainSectionHedear p {
+  font-style: normal;
+  font-weight: 300;
+  font-size: 14px;
+  color: #121212;
+  display: inline-block;
+  padding: 10px;
+  margin: 0px;
+  border: 1px solid rgb(101, 101, 101);
+}
+.sliderTitle::before {
+  content: "";
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  background: #a31c20;
+  border-radius: 8px;
+  margin-left: 8px;
+}
+.sliderTitle {
+  font-family: iranSansExtraBold;
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 48px;
+  padding: 20px;
+  margin: 0px;
+}
+
+.sectionContent {
+  min-height: 100px;
+  border-color: #a31c20;
+  border-width: 1px 1px 1px 20px;
+  border-style: solid;
+}
+.sectionContent h6 {
+  font-family: iranSansExtraBold;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 20px;
+  margin: 0px;
+  padding: 5px 10px;
+  background-color: #a31c20;
+  color: #fff;
+}
+.sectionContent ul {
+  margin-top: 0px;
+}
+.sectionContentDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 10px;
+}
+.sectionContentDetails p {
+  border: none;
+  padding: 0px;
+}
+
+
+@media only screen and (min-width: 1250px) {
+  .mainSectionHedear {
+    width: 100%;
+  }
+  .sliderContainer {
+    /* padding: 60px 100px; */
+    min-height: 700px;
+    gap: 32px;
+  }
+  .contentContainer{
+    padding: 60px 100px; 
+}
+}
+
+.DELfooter {
+  width: 100vw;
+  height: 100px;
+  background-color: rgb(64, 64, 64);
+  text-align: center;
+  color: #fff;
+  padding: 30px;
+}
